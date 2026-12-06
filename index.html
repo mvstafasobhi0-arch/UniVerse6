@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>جامعة UniVerse</title>
+  <meta name="description" content="جامعة UniVerse English">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_EG">
+  <meta property="og:title" content="جامعة UniVerse">
+<script>
+/* Entry point: choose the visitor's language before anything paints.
+   1) a stored choice always wins (the language switch on every page sets uv_lang)
+   2) otherwise the browser's own language decides: English -> English site, anything else -> Arabic */
+(function(){
+  var lang=null;
+  try{lang=localStorage.getItem('uv_lang');}catch(e){}
+  if(lang!=='en'&&lang!=='ar'){
+    var nav=window.navigator||{};
+    var list=(nav.languages&&nav.languages.length)?nav.languages:[nav.language||nav.userLanguage||''];
+    var first=String(list[0]||'').toLowerCase();
+    lang=(first.indexOf('en')===0)?'en':'ar';
+  }
+  location.replace(lang==='en'?'en/landing.html':'landing.html');
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=landing.html"></noscript>
+<!--uv-layer--><link rel="stylesheet" href="assets/uv-tokens.css">
+<link rel="stylesheet" href="assets/uv-type.css"><!--/uv-layer-->
+<link rel="stylesheet" href="assets/uv-elevate.css">
+<style>
+/* fallback state: shown only if the jump to the homepage is blocked */
+html,body{margin:0;min-height:100%}
+body{background:var(--c-ink-50,#f5f1ec);display:grid;place-items:center;min-height:100vh;
+  font-family:'UVArabic','SG',Tahoma,Arial,sans-serif}
+body>p{margin:0;display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+body>p>a{display:inline-block;color:var(--c-bark-200,#463129);background:var(--c-paper-1000,#fff);
+  border:1.5px solid var(--c-bark-200,#463129);border-radius:99px;padding:14px 30px;
+  text-decoration:none;font-weight:800;font-size:15px;line-height:1}
+body>p>a:hover{background:var(--c-bark-200,#463129);color:var(--c-paper-1000,#fff)}
+</style>
+<!--kb13-->
+<link rel="canonical" href="https://mvstafasobhi0-arch.github.io/UniVerse/">
+<link rel="alternate" hreflang="ar" href="https://mvstafasobhi0-arch.github.io/UniVerse/">
+<link rel="alternate" hreflang="en" href="https://mvstafasobhi0-arch.github.io/UniVerse/en/index.html">
+<link rel="alternate" hreflang="x-default" href="https://mvstafasobhi0-arch.github.io/UniVerse/">
+<meta property="og:url" content="https://mvstafasobhi0-arch.github.io/UniVerse/">
+<meta property="og:site_name" content="جامعة UniVerse">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://mvstafasobhi0-arch.github.io/UniVerse/assets/photos/campus-aerial.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="853">
+<meta property="og:image:alt" content="جامعة UniVerse">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="جامعة UniVerse">
+<meta name="twitter:description" content="جامعة UniVerse English">
+<meta property="og:description" content="جامعة UniVerse English">
+<meta name="twitter:image" content="https://mvstafasobhi0-arch.github.io/UniVerse/assets/photos/campus-aerial.jpg">
+<meta name="theme-color" content="#463129">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<!--/kb13-->
+</head>
+<body>
+<p><a href="landing.html">جامعة UniVerse</a><a href="en/landing.html" hreflang="en" lang="en">English</a></p>
+<link rel="stylesheet" href="assets/palette-building.css">
+<link rel="stylesheet" href="assets/type-sourcesans.css">
+<link rel="stylesheet" href="assets/uv-craft.css">
+<script src="assets/uv-craft.js" defer></script>
+</body>
+</html>
